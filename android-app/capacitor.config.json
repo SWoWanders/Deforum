@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.deforum",
+  "appName": "Aethermorph",
+  "webDir": "www",
+  "backgroundColor": "#07070D",
+  "android": {
+    "allowMixedContent": false
+  }
+}

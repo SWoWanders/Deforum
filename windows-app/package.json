@@ -1,0 +1,22 @@
+{
+  "name": "aethermorph",
+  "productName": "Aethermorph",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aethermorph for Windows",
+  "author": "Steve's World of Wanders",
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "latest",
+    "electron-builder": "latest"
+  },
+  "build": {
+    "appId": "io.github.swowanders.deforum",
+    "productName": "Aethermorph",
+    "files": ["main.js", "app.json", "icon.png"],
+    "extraResources": [{ "from": "www", "to": "www" }],
+    "directories": { "output": "dist" },
+    "win": { "target": [{ "target": "portable", "arch": ["x64"] }], "icon": "icon.png" },
+    "portable": { "artifactName": "${env.EXE_NAME}.exe" }
+  }
+}
